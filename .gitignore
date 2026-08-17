@@ -1,0 +1,5 @@
+/target/
+*.ekv
+*.ekv.compact.tmp
+*.ekv.compact.bak
+
